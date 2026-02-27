@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-kicad-sch-api"
+name = "iflow-mcp_circuit-synth-mcp-kicad-sch-api"
 version = "0.2.2"
 description = "Model Context Protocol server for KiCAD schematic manipulation"
 readme = "README.md"
